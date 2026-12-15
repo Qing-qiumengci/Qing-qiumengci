@@ -1,16 +1,49 @@
-## Hi there 👋
+<div id="title" align="center">
 
-<!--
-**Qing-qiumengci/Qing-qiumengci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🍂 卿_秋梦辞 (Qing-qiumengci)
 
-Here are some ideas to get you started:
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Ma+Shan+Zheng&size=45&pause=1000&color=EE99A0&center=true&vCenter=true&width=500&lines=卿本清秋一梦客;秋梦辞往，万象更新)
+![qingqiumengci](https://wx4.sinaimg.cn/large/008v8I66gy1hs78oxkklqj33pc2gw4qq.jpg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏮 卷首语  
+> 「佛又曰：咩悉数阿墀陀唎耶埵沙羯埵钵呼醯啰室沙曳那哆蒙娑舍钵萨娑帝诃呼怛俱吉漫」
+
+<br>
+
+[![](https://img.shields.io/badge/语言-C%20%7C%20Python-264653?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Qing-qiumengci?tab=repositories)
+[![](https://img.shields.io/badge/状态-浑水摸鱼-E76F51?style=for-the-badge&logo=github&logoColor=white)]()
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,git,github,vscode,linux,md" alt="tech stack" />
+</p>
+
+</div>
+
+---
+
+### 🐍 蛇行 · 星轨
+
+> *“星子循迹，吞食昼夜，终成归途。”*
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Qing-qiumengci/Qing-qiumengci/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Qing-qiumengci/Qing-qiumengci/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Qing-qiumengci/Qing-qiumengci/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <strong style="font-size:1.2em; color:#8839ef;">“入梦者，已逾此数矣~”</strong>
+</p>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Qing-qiumengci&color=8839ef&style=flat-square&label=UV" alt="访客统计" />
+</div>
+<p align="center">
+  <sub><em style="color:#aaa; font-size:0.9em;">总觉月落比日出更好看</em></sub>
+</p>
